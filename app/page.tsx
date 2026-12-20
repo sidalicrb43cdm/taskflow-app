@@ -44,12 +44,11 @@ export default function Home() {
     }
   };
 
-  // تحديد النصوص على حساب اللغة المختارة
   const text = t[lang as keyof typeof t];
 
   return (
     <main className="min-h-screen bg-[#050505] text-white flex flex-col items-center justify-center p-8 relative overflow-hidden font-sans">
-      
+
       {/* أزرار تبديل اللغة */}
       <div className="absolute top-6 right-6 z-50 flex gap-2">
         {["ar", "fr", "en"].map((l) => (
@@ -65,16 +64,16 @@ export default function Home() {
         ))}
       </div>
 
-      {/* تأثير الشبكة (Grid Background) */}
+      {/* تأثير الشبكة */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,transparent_1px)] bg-[size:14px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
 
-      {/* أضواء النيون فالخلفية */}
+      {/* أضواء النيون */}
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/30 rounded-full blur-[120px] animate-pulse"></div>
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-fuchsia-500/30 rounded-full blur-[120px] animate-pulse"></div>
 
       <div className="relative z-10 max-w-4xl w-full text-center flex flex-col items-center">
-        
-        {/* بادج صغير فوق */}
+
+        {/* بادج */}
         <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-sm font-medium tracking-wide">
           🟢 {text.available}
         </div>
@@ -82,60 +81,56 @@ export default function Home() {
         <h1 className="text-6xl md:text-7xl font-extrabold mb-6 tracking-tight">
           {text.hello} <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-fuchsia-500">
-            Sidalí Bouda
+            Sidali Bouda
           </span>
         </h1>
-        
+
         <h2 className="text-2xl md:text-3xl font-light text-gray-400 mb-8">
           {text.role}
         </h2>
-        
+
         <p className="text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed">
           {text.desc}
         </p>
 
         {/* الأزرار */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-          <a 
-            href="https://github.com/sidalicrb43cdm" 
-            target="_blank" 
+          <a
+            href="https://github.com/sidalicrb43cdm"
+            target="_blank"
             rel="noopener noreferrer"
             className="group relative px-8 py-4 bg-white text-black font-bold rounded-lg overflow-hidden transition-all hover:scale-105 flex items-center justify-center gap-2"
           >
             <FaGithub /> {text.github}
           </a>
-          
-          <a 
-            href="mailto:boudasidali43@gmail.com" 
+
+          <a
+            href="mailto:boudasidali43@gmail.com"
             className="group relative px-8 py-4 bg-transparent border border-white/20 text-white font-bold rounded-lg overflow-hidden transition-all hover:bg-white/5 hover:border-cyan-400 flex items-center justify-center gap-2"
           >
             <FaEnvelope /> {text.talk}
           </a>
         </div>
 
-        {/* قسم المشاريع */}
+        {/* المشاريع */}
         <div className="w-full">
-          <h3 className="text-2xl font-bold mb-6 text-gray-200 text-left border-b border-gray-800 pb-2">{text.projects}</h3>
-          
+          <h3 className="text-2xl font-bold mb-6 text-gray-200 text-left border-b border-gray-800 pb-2">
+            {text.projects}
+          </h3>
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
-            
-            {/* المشروع 1: AluBL */}
+
             <div className="bg-white/5 border border-white/10 p-6 rounded-xl hover:border-cyan-500/50 transition-colors">
               <h4 className="text-xl font-bold text-white mb-2">AluBL SaaS Platform</h4>
-              <p className="text-gray-400 text-sm mb-4">
-                {text.alublDesc}
-              </p>
+              <p className="text-gray-400 text-sm mb-4">{text.alublDesc}</p>
               <div className="flex gap-2 text-xs text-cyan-400 font-mono">
                 <span>Python</span> • <span>FastAPI</span> • <span>Flutter</span>
               </div>
             </div>
 
-            {/* المشروع 2: TaskFlow */}
             <div className="bg-white/5 border border-white/10 p-6 rounded-xl hover:border-fuchsia-500/50 transition-colors">
               <h4 className="text-xl font-bold text-white mb-2">TaskFlow App</h4>
-              <p className="text-gray-400 text-sm mb-4">
-                {text.taskflowDesc}
-              </p>
+              <p className="text-gray-400 text-sm mb-4">{text.taskflowDesc}</p>
               <div className="flex gap-2 text-xs text-fuchsia-400 font-mono">
                 <span>Next.js</span> • <span>React</span> • <span>Tailwind</span>
               </div>
@@ -146,7 +141,13 @@ export default function Home() {
 
         {/* LinkedIn */}
         <div className="flex gap-8 justify-center mt-16">
-          <a href="https://www.linkedin.com/in/sidali-bouda-3002613a7/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#0A66C2] transition-colors text-3xl" title="LinkedIn">
+          <a
+            href="https://www.linkedin.com/in/sidali-bouda-3002613a7/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-400 hover:text-[#0A66C2] transition-colors text-3xl"
+            title="LinkedIn"
+          >
             <FaLinkedin />
           </a>
         </div>
